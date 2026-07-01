@@ -1,0 +1,769 @@
+/* ==========================================
+        Google Fonts
+========================================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+:root{
+
+--gold1:#ff9800;
+--gold2:#ffbf00;
+--gold3:#ffd54f;
+
+--dark:#111827;
+--dark2:#0b0b0b;
+
+--white:#ffffff;
+
+--shadow:0 15px 35px rgba(0,0,0,.25);
+
+}
+
+body{
+
+background:#101114;
+
+color:white;
+
+font-family:"Poppins","Cairo",sans-serif;
+
+overflow-x:hidden;
+
+transition:.4s;
+
+}
+
+body.dark{
+
+background:#050505;
+
+}
+
+
+/* ==========================================
+        ScrollBar
+========================================== */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:linear-gradient(var(--gold1),var(--gold2));
+
+border-radius:50px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#151515;
+
+}
+
+
+/* ==========================================
+        Loading
+========================================== */
+
+#loader{
+
+position:fixed;
+
+inset:0;
+
+background:#0a0a0a;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+z-index:999999;
+
+transition:.7s;
+
+}
+
+#loader.hide{
+
+opacity:0;
+
+visibility:hidden;
+
+}
+
+#loader h1{
+
+font-family:Orbitron,sans-serif;
+
+font-size:80px;
+
+letter-spacing:4px;
+
+background:linear-gradient(
+90deg,
+var(--gold1),
+var(--gold3),
+var(--gold1)
+);
+
+-webkit-background-clip:text;
+
+-webkit-text-fill-color:transparent;
+
+}
+
+.loading-bar{
+
+width:320px;
+
+height:8px;
+
+background:#333;
+
+margin-top:35px;
+
+border-radius:20px;
+
+overflow:hidden;
+
+}
+
+.loading-bar span{
+
+display:block;
+
+width:0;
+
+height:100%;
+
+background:linear-gradient(90deg,var(--gold1),var(--gold3));
+
+animation:loading 2s linear forwards;
+
+}
+
+@keyframes loading{
+
+to{
+
+    width:100%;
+
+}
+
+}
+
+
+/* ==========================================
+        Banner
+========================================== */
+
+.banner{
+
+width:min(94%,1450px);
+
+margin:30px auto;
+
+padding:30px;
+
+background:linear-gradient(
+135deg,
+var(--gold1),
+var(--gold2),
+var(--gold3),
+var(--gold1)
+);
+
+border-radius:40px;
+
+box-shadow:var(--shadow);
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+flex-wrap:wrap;
+
+gap:30px;
+
+}
+
+
+/* ==========================================
+        Logo
+========================================== */
+
+.logo{
+
+width:120px;
+
+height:120px;
+
+border-radius:22px;
+
+overflow:hidden;
+
+cursor:pointer;
+
+transition:.4s;
+
+}
+
+.logo img{
+
+width:100%;
+
+height:100%;
+
+object-fit:contain;
+
+transition:.4s;
+
+}
+
+.logo:hover{
+
+transform:scale(1.08);
+
+}
+
+.logo:hover img{
+
+transform:rotate(5deg);
+
+}
+
+
+/* ==========================================
+        Brand
+========================================== */
+
+.brand{
+
+flex:1;
+
+}
+
+.brand h1{
+
+font-size:60px;
+
+font-family:Orbitron,sans-serif;
+
+color:#1b1b1b;
+
+letter-spacing:3px;
+
+}
+
+.brand p{
+
+color:#2f2f2f;
+
+font-size:18px;
+
+margin-top:8px;
+
+}
+
+
+/* ==========================================
+        Theme Button
+========================================== */
+
+.theme{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+#themeBtn{
+
+width:65px;
+
+height:65px;
+
+border:none;
+
+border-radius:50%;
+
+font-size:28px;
+
+cursor:pointer;
+
+background:#ffffff66;
+
+transition:.4s;
+
+}
+
+#themeBtn:hover{
+
+transform:rotate(180deg);
+
+background:white;
+
+}
+
+
+/* ==========================================
+        Menu
+========================================== */
+
+nav{
+
+width:100%;
+
+display:flex;
+
+justify-content:center;
+
+gap:25px;
+
+margin-top:10px;
+
+}
+
+nav a{
+
+text-decoration:none;
+
+color:#111;
+
+background:#ffffff66;
+
+padding:15px 35px;
+
+border-radius:50px;
+
+font-weight:700;
+
+transition:.4s;
+
+}
+
+nav a:hover{
+
+background:#111;
+
+color:white;
+
+transform:translateY(-5px);
+
+}
+
+
+/* ==========================================
+        Responsive
+========================================== */
+
+@media(max-width:900px){
+
+.banner{
+
+justify-content:center;
+
+text-align:center;
+
+}
+
+.brand{
+
+width:100%;
+
+}
+
+.brand h1{
+
+font-size:42px;
+
+}
+
+nav{
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+nav a{
+
+width:260px;
+
+text-align:center;
+
+}
+
+}
+/*=========================================
+        عنوان الصفحة
+=========================================*/
+
+.title{
+
+width:90%;
+
+margin:70px auto 40px;
+
+text-align:center;
+
+}
+
+.title h2{
+
+font-size:55px;
+
+color:#ffbf00;
+
+font-family:"Orbitron",sans-serif;
+
+margin-bottom:15px;
+
+letter-spacing:2px;
+
+}
+
+.title p{
+
+color:#d9d9d9;
+
+font-size:18px;
+
+}
+
+
+/*=========================================
+        Gallery
+=========================================*/
+
+.gallery{
+
+width:92%;
+
+margin:auto;
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+gap:35px;
+
+padding:40px 0;
+
+}
+
+.card{
+
+background:#181818;
+
+border-radius:25px;
+
+overflow:hidden;
+
+transition:.4s;
+
+box-shadow:0 12px 30px rgba(0,0,0,.35);
+
+}
+
+.card:hover{
+
+transform:translateY(-12px);
+
+box-shadow:0 0 30px rgba(255,191,0,.35);
+
+}
+
+.card img{
+
+width:100%;
+
+height:280px;
+
+object-fit:cover;
+
+transition:.5s;
+
+}
+
+.card:hover img{
+
+transform:scale(1.08);
+
+}
+
+.card h3{
+
+text-align:center;
+
+padding:22px;
+
+font-size:24px;
+
+color:#ffbf00;
+
+}
+
+
+/*=========================================
+        Videos
+=========================================*/
+
+.videos{
+
+width:92%;
+
+margin:80px auto;
+
+}
+
+.videos h2{
+
+text-align:center;
+
+color:#ffbf00;
+
+font-size:48px;
+
+margin-bottom:45px;
+
+font-family:"Orbitron",sans-serif;
+
+}
+
+.video-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
+
+gap:35px;
+
+}
+
+.video-grid video{
+
+width:100%;
+
+border-radius:20px;
+
+background:#000;
+
+box-shadow:0 15px 35px rgba(0,0,0,.35);
+
+transition:.4s;
+
+}
+
+.video-grid video:hover{
+
+transform:scale(1.03);
+
+}
+
+
+/*=========================================
+        Footer
+=========================================*/
+
+footer{
+
+margin-top:80px;
+
+padding:60px 20px;
+
+text-align:center;
+
+background:#0a0a0a;
+
+border-top:2px solid #ffbf00;
+
+}
+
+footer h2{
+
+font-family:"Orbitron",sans-serif;
+
+font-size:42px;
+
+color:#ffbf00;
+
+margin-bottom:15px;
+
+}
+
+footer p{
+
+color:#aaa;
+
+font-size:16px;
+
+}
+
+
+/*=========================================
+        الوضع الليلي
+=========================================*/
+
+body.dark .card{
+
+background:#101010;
+
+}
+
+body.dark footer{
+
+background:#050505;
+
+}
+
+body.dark .title p{
+
+color:#cfcfcf;
+
+}
+
+
+/*=========================================
+        Responsive
+=========================================*/
+
+@media(max-width:992px){
+
+.title h2{
+
+font-size:42px;
+
+}
+
+.videos h2{
+
+font-size:40px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.gallery{
+
+grid-template-columns:1fr;
+
+}
+
+.video-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.card img{
+
+height:230px;
+
+}
+
+.title h2{
+
+font-size:34px;
+
+}
+
+.videos h2{
+
+font-size:32px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.title{
+
+margin-top:40px;
+
+}
+
+.title h2{
+
+font-size:28px;
+
+}
+
+.title p{
+
+font-size:15px;
+
+}
+
+.card h3{
+
+font-size:20px;
+
+}
+
+footer h2{
+
+font-size:30px;
+
+}
+
+footer p{
+
+font-size:14px;
+
+}
+
+}
+/* Animation */
+
+.card,
+.video-grid video{
+
+opacity:0;
+
+transform:translateY(60px);
+
+transition:0.8s;
+
+}
+
+.card.show,
+.video-grid video.show{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+/* Active Menu */
+
+nav a.active{
+
+background:#111;
+
+color:#fff;
+
+}

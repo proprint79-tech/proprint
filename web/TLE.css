@@ -1,0 +1,734 @@
+/*=============================================
+            Reset
+=============================================*/
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    scroll-behavior:smooth;
+
+}
+
+:root{
+
+    --gold1:#ff9800;
+    --gold2:#ffbf00;
+    --gold3:#ffd54f;
+
+    --dark:#111827;
+    --dark2:#050505;
+
+    --white:#ffffff;
+
+}
+
+/*=============================================
+            Body
+=============================================*/
+
+body{
+
+    font-family:"Poppins","Cairo",sans-serif;
+
+    background:#111827;
+
+    color:white;
+
+    transition:.4s;
+
+    overflow-x:hidden;
+
+}
+
+body.dark{
+
+    background:#050505;
+
+}
+
+/*=============================================
+            Scroll Bar
+=============================================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:linear-gradient(var(--gold1),var(--gold2));
+
+    border-radius:50px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#111;
+
+}
+
+/*=============================================
+            Loading
+=============================================*/
+
+#loader{
+
+    position:fixed;
+
+    inset:0;
+
+    background:#090909;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    z-index:99999;
+
+    transition:.7s;
+
+}
+
+#loader.hide{
+
+    opacity:0;
+
+    visibility:hidden;
+
+}
+
+#loader h1{
+
+    font-family:Orbitron,sans-serif;
+
+    font-size:80px;
+
+    letter-spacing:4px;
+
+    background:linear-gradient(90deg,var(--gold1),var(--gold3));
+
+    -webkit-background-clip:text;
+
+    -webkit-text-fill-color:transparent;
+
+}
+
+.loading-bar{
+
+    width:330px;
+
+    height:8px;
+
+    margin-top:30px;
+
+    border-radius:50px;
+
+    background:#333;
+
+    overflow:hidden;
+
+}
+
+.loading-bar span{
+
+    display:block;
+
+    width:0;
+
+    height:100%;
+
+    background:linear-gradient(90deg,var(--gold1),var(--gold3));
+
+    animation:loading 2s linear forwards;
+
+}
+
+@keyframes loading{
+
+    to{
+
+        width:100%;
+
+    }
+
+}
+
+/*=============================================
+            Banner
+=============================================*/
+
+.banner{
+
+    width:min(95%,1450px);
+
+    margin:30px auto;
+
+    padding:30px;
+
+    border-radius:40px;
+
+    background:linear-gradient(
+        135deg,
+        var(--gold1),
+        var(--gold2),
+        var(--gold3)
+    );
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:25px;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.3);
+
+}
+
+/*=============================================
+            Logo
+=============================================*/
+
+.logo{
+
+    width:120px;
+
+    height:120px;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+
+.logo img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:contain;
+
+    transition:.4s;
+
+}
+
+.logo:hover{
+
+    transform:scale(1.08);
+
+}
+
+.logo:hover img{
+
+    transform:rotate(5deg);
+
+}
+
+/*=============================================
+            Brand
+=============================================*/
+
+.brand{
+
+    flex:1;
+
+}
+
+.brand h1{
+
+    font-family:Orbitron,sans-serif;
+
+    font-size:60px;
+
+    color:#1d1d1d;
+
+}
+
+.brand p{
+
+    color:#333;
+
+    margin-top:10px;
+
+}
+
+/*=============================================
+            Theme
+=============================================*/
+
+#themeBtn{
+
+    width:65px;
+
+    height:65px;
+
+    border:none;
+
+    border-radius:50%;
+
+    font-size:28px;
+
+    cursor:pointer;
+
+    background:#ffffff88;
+
+    transition:.4s;
+
+}
+
+#themeBtn:hover{
+
+    transform:rotate(180deg);
+
+}
+
+/*=============================================
+            Navigation
+=============================================*/
+
+nav{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    margin-top:15px;
+
+}
+
+nav a{
+
+    text-decoration:none;
+
+    color:#111;
+
+    padding:14px 35px;
+
+    background:#ffffff77;
+
+    border-radius:40px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+nav a:hover{
+
+    background:#111;
+
+    color:white;
+
+    transform:translateY(-5px);
+
+}
+
+/*=============================================
+            Page Title
+=============================================*/
+
+.page-title{
+
+    width:90%;
+
+    margin:70px auto 40px;
+
+    text-align:center;
+
+}
+
+.page-title h2{
+
+    font-size:55px;
+
+    color:var(--gold2);
+
+    font-family:Orbitron,sans-serif;
+
+}
+
+.page-title p{
+
+    color:#ddd;
+
+    margin-top:12px;
+
+    font-size:18px;
+
+}
+/*=============================================
+            Contact Grid
+=============================================*/
+
+.contact-grid{
+
+    width:min(92%,1400px);
+
+    margin:60px auto 90px;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:35px;
+
+}
+
+/*=============================================
+            Contact Card
+=============================================*/
+
+.contact-card{
+
+    background:#1b1b1b;
+
+    border:2px solid rgba(255,191,0,.15);
+
+    border-radius:25px;
+
+    padding:35px 25px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    transition:.4s;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+
+}
+
+.contact-card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:#ffbf00;
+
+    box-shadow:0 0 35px rgba(255,191,0,.30);
+
+}
+
+/*=============================================
+            Icons
+=============================================*/
+
+.icon{
+
+    font-size:60px;
+
+    margin-bottom:25px;
+
+    transition:.4s;
+
+}
+
+.contact-card:hover .icon{
+
+    transform:scale(1.15);
+
+}
+
+/*=============================================
+            Icon Colors
+=============================================*/
+
+.facebook{
+
+    color:#1877F2;
+
+}
+
+.tiktok{
+
+    color:#ffffff;
+
+}
+
+.business{
+
+    color:#25D366;
+
+}
+
+.whatsapp{
+
+    color:#25D366;
+
+}
+
+.writing{
+
+    color:#ffbf00;
+
+}
+
+.phone{
+
+    color:#ff9800;
+
+}
+
+/*=============================================
+            Buttons
+=============================================*/
+
+.contact-card a{
+
+    width:100%;
+
+    text-decoration:none;
+
+    text-align:center;
+
+    padding:18px;
+
+    border-radius:18px;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    color:#111;
+
+    background:linear-gradient(
+        135deg,
+        #ff9800,
+        #ffd54f
+    );
+
+    transition:.4s;
+
+}
+
+.contact-card a:hover{
+
+    background:#ffffff;
+
+    transform:scale(1.05);
+
+}
+
+/*=============================================
+            Footer
+=============================================*/
+
+footer{
+
+    padding:60px 20px;
+
+    background:#090909;
+
+    text-align:center;
+
+    border-top:2px solid #ffbf00;
+
+}
+
+footer h2{
+
+    font-family:Orbitron,sans-serif;
+
+    color:#ffbf00;
+
+    font-size:42px;
+
+    margin-bottom:15px;
+
+}
+
+footer p{
+
+    color:#bdbdbd;
+
+}
+
+/*=============================================
+            Dark Mode
+=============================================*/
+
+body.dark .contact-card{
+
+    background:#111111;
+
+}
+
+body.dark footer{
+
+    background:#050505;
+
+}
+
+body.dark nav a{
+
+    color:#111;
+
+}
+
+/*=============================================
+            Responsive
+=============================================*/
+
+@media(max-width:992px){
+
+.brand{
+
+    text-align:center;
+
+    width:100%;
+
+}
+
+.brand h1{
+
+    font-size:46px;
+
+}
+
+.page-title h2{
+
+    font-size:42px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.banner{
+
+    justify-content:center;
+
+    text-align:center;
+
+}
+
+nav{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+nav a{
+
+    width:260px;
+
+}
+
+.contact-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.contact-card{
+
+    padding:30px;
+
+}
+
+.icon{
+
+    font-size:52px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.logo{
+
+    width:90px;
+
+    height:90px;
+
+}
+
+.brand h1{
+
+    font-size:34px;
+
+}
+
+.brand p{
+
+    font-size:14px;
+
+}
+
+.page-title{
+
+    margin-top:45px;
+
+}
+
+.page-title h2{
+
+    font-size:28px;
+
+}
+
+.page-title p{
+
+    font-size:15px;
+
+}
+
+.contact-card{
+
+    padding:25px 18px;
+
+}
+
+.contact-card a{
+
+    font-size:16px;
+
+    padding:15px;
+
+}
+
+footer h2{
+
+    font-size:28px;
+
+}
+
+footer p{
+
+    font-size:14px;
+
+}
+
+}
